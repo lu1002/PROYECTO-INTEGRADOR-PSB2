@@ -172,15 +172,6 @@ El lenguaje implementa un subconjunto de Python.
 La inferencia de tipos es básica y no sustituye
 un analizador semántico completo.
 
-## Documentación
-
-[Consultar documentación completa del proyecto](docs/entregable_final.pdf)
-
-## Licencia
-
-Consultar el archivo LICENSE.
-
----
 
 Universidad Autónoma de Tamaulipas
 
