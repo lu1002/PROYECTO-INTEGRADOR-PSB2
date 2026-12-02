@@ -13,9 +13,9 @@ Proyecto integrador de Programación de Sistemas de Base 2.
 
 ## Integrantes
 
-- Suarez Martínez Maciel Francisco-2213332213
-- Estrada Olvera Frank-2211330015
-- Antonio Guzman Iris Lucero-2203339020
+- Suarez Martínez Maciel Francisco-Matricula:2213332213
+- Estrada Olvera Frank-Matricula:2211330015
+- Antonio Guzman Iris Lucero-Matricula:2203339020
 
 ## Descripción del proyecto
 
@@ -135,13 +135,7 @@ public class programa_01 {
 }
 ```
 
-## Arquitectura del sistema
 
-![Arquitectura](docs/architecture.png)
-
-## Árbol sintáctico
-
-![Árbol sintáctico](docs/arbol_sintactico.png)
 
 ## Estructura del repositorio
 
